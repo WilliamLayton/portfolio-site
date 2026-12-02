@@ -175,12 +175,12 @@ section {
     padding: 1.5rem;
     outline: 3px solid var(--secondary-color-2);
     box-shadow: 5px 5px 10px 2px rgba(0, 0, 0, 0.3);
-    background-image: url("/assets/images/cloud-bg.jpg");
+    background-image: url("../images/cloud-bg.jpg");
     background-size: 100%;
 }
 
 .my-links#addy-book {
-    background-image: url("/assets/images/line-bg.jpg");
+    background-image: url("../images/line-bg.jpg");
     background-size: auto;
 }
 
