@@ -280,6 +280,10 @@ section {
     max-height: 300px;
 }
 
+.hobby-item img#art {
+    max-width: 100px;
+}
+
 .hobby-item p {
     margin-top: 0.5rem; /* Adds some space between the image and the text */
     font-size: 0.9rem; /* Adjust font size as needed */
